@@ -1,0 +1,23 @@
+---
+title: "Projects"
+---
+
+Below are a few projects I plan to expand on throughout this course.
+
+## Data Visualization Dashboard (R / Python)
+
+A dashboard that explores patterns in datasets using visualizations and summary statistics.
+
+## Data Analysis Model Chart (Team Project)
+
+A team project where we analyzed trends in a dataset provided to us and presented our conclusions with customizable input options.
+
+## Game Mechanics Prototype (C++ / MATLAB)
+
+A small prototype game (replica of Angry Birds) exploring areas of logic, inputs, and system behavior.
+
+------------------------------------------------------------------------
+
+More projects will be added as I complete work in this class.
+
+------------------------------------------------------------------------

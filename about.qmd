@@ -1,0 +1,19 @@
+---
+title: "About Me"
+---
+
+Hi! My name is Gabriel Peter Guerrero and I’m a Data Science student minoring in Corporate Communications at Baylor University.\
+I’m interested in pursuing a career in business analytics, AI research, and database managment.
+
+## Skills
+
+-   R Studio, Python, SQL, C++
+-   Data Analysis and Visualization
+-   Teamwork, collaboration, and communication
+
+## Links
+
+-   LinkedIn: <https://www.linkedin.com/in/gabeguerrero8>
+-   Email: [Gabriel_guerrero1\@baylor.edu](mailto:Gabriel_guerrero1@baylor.edu){.email}
+
+------------------------------------------------------------------------
